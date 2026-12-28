@@ -1,3 +1,6 @@
+<!-- Portfolio visual header: insert at top of README.md, above existing title. Keep existing content below. -->
+![IPL Data Analysis](docs/assets/banner.svg)
+
 # 🏏 IPL Cricket Data Analysis
 
 ## Overview
@@ -31,3 +34,45 @@ This project analyzes Indian Premier League (IPL) match data from 2008 to 2024 u
 
 ## Author
 **VijayKrishna Ramraj** | IS635 Spring 2026 | CSULB
+
+## Dashboard
+
+### Animated Wins by Season
+
+![Animated Wins by Season](Animated%20Wins%20by%20Season.png)
+
+### IPL Match Analysis Dashboard
+
+![IPL Match Analysis Dashboard](IPL%20Match%20Analysis%20Dashboard.png)
+
+### IPL Performance Overview
+
+![IPL Performance Overview](IPL%20Performance%20Overview.png)
+
+### Result Margin Distribution
+
+![Result Margin Distribution](Result%20Margin%20Distribution.png)
+
+### Story 1
+
+![Story 1](Story%201.png)
+
+### Team Wins Trend
+
+![Team Wins Trend](Team%20Wins%20Trend.png)
+
+### Winner by Season Heatmap
+
+![Winner by Season Heatmap](Winner%20by%20Season%20Heatmap.png)
+
+### Wins Bubble Chart
+
+![Wins Bubble Chart](Wins%20Bubble%20Chart.png)
+
+### Wins by Team
+
+![Wins by Team](Wins%20by%20Team.png)
+
+### Wins Per Season Table
+
+![Wins Per Season Table](Wins%20Per%20Season%20Table.png)
